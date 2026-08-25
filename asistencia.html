@@ -1,0 +1,224 @@
+istencia · HTML
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confirmar asistencia · Babyshower de Kalessy Zeynep</title>
+<link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+ 
+  <header class="encabezado">
+    <nav class="nav">
+      <a href="index.html" class="nav-marca">Kalessy Zeynep</a>
+      <ul class="nav-enlaces">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="etapas.html">Etapas</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+        <li><a href="asistencia.html" class="activo">Asistencia</a></li>
+      </ul>
+    </nav>
+  </header>
+ 
+  <section class="pagina-hero">
+    <p class="eyebrow">Confirma tu presencia</p>
+    <h1 class="pagina-titulo">Asistencia</h1>
+  </section>
+ 
+  <section class="seccion-formulario">
+    <svg class="guirnalda" viewBox="0 0 480 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="margin-bottom: 54px;">
+      <path d="M40,70 C120,20 180,20 240,70" />
+      <path d="M240,70 C300,20 360,20 440,70" />
+      <ellipse class="relleno" cx="70" cy="55" rx="7" ry="14" transform="rotate(-30 70 55)"/>
+      <ellipse class="relleno-claro" cx="95" cy="40" rx="6" ry="12" transform="rotate(-20 95 40)"/>
+      <ellipse class="relleno" cx="125" cy="30" rx="7" ry="14" transform="rotate(-8 125 30)"/>
+      <ellipse class="relleno-claro" cx="160" cy="26" rx="6" ry="12" transform="rotate(4 160 26)"/>
+      <ellipse class="relleno" cx="195" cy="32" rx="7" ry="14" transform="rotate(18 195 32)"/>
+      <ellipse class="relleno-claro" cx="410" cy="55" rx="7" ry="14" transform="rotate(30 410 55)"/>
+      <ellipse class="relleno" cx="385" cy="40" rx="6" ry="12" transform="rotate(20 385 40)"/>
+      <ellipse class="relleno-claro" cx="355" cy="30" rx="7" ry="14" transform="rotate(8 355 30)"/>
+      <ellipse class="relleno" cx="320" cy="26" rx="6" ry="12" transform="rotate(-4 320 26)"/>
+      <ellipse class="relleno-claro" cx="285" cy="32" rx="7" ry="14" transform="rotate(-18 285 32)"/>
+      <circle class="relleno-jade" cx="108" cy="46" r="5"/>
+      <circle class="relleno-jade" cx="115" cy="38" r="4"/>
+      <circle class="relleno-jade" cx="143" cy="24" r="5"/>
+      <circle class="relleno-jade" cx="150" cy="17" r="4"/>
+      <circle class="relleno-jade" cx="178" cy="24" r="4.5"/>
+      <circle class="relleno-jade" cx="184" cy="17" r="3.5"/>
+      <circle class="relleno-jade" cx="372" cy="46" r="5"/>
+      <circle class="relleno-jade" cx="365" cy="38" r="4"/>
+      <circle class="relleno-jade" cx="337" cy="24" r="5"/>
+      <circle class="relleno-jade" cx="330" cy="17" r="4"/>
+      <circle class="relleno-jade" cx="302" cy="24" r="4.5"/>
+      <circle class="relleno-jade" cx="296" cy="17" r="3.5"/>
+    </svg>
+ 
+    <div class="tarjeta-formulario">
+      <form id="formulario-rsvp">
+ 
+        <div class="campo">
+          <label for="nombre">Nombres</label>
+          <input type="text" id="nombre" name="nombre" required placeholder="Escribe tu nombre">
+        </div>
+ 
+        <div class="campo">
+          <label for="apellidos">Apellidos</label>
+          <input type="text" id="apellidos" name="apellidos" required placeholder="Escribe tus apellidos">
+        </div>
+ 
+        <div class="campo">
+          <label>¿Nos acompañarás?</label>
+          <div class="opciones-asistencia">
+            <label class="opcion-radio">
+              <input type="radio" name="asistencia" value="Sí asistiré" required>
+              <span class="caja">Sí, asistiré</span>
+            </label>
+            <label class="opcion-radio">
+              <input type="radio" name="asistencia" value="No podré asistir">
+              <span class="caja">No podré ir</span>
+            </label>
+          </div>
+        </div>
+ 
+        <button type="submit" class="boton boton-ancho">Enviar mi confirmación</button>
+ 
+        <div class="mensaje-confirmacion" id="mensaje-gracias">
+          Gracias por confirmar. Se abrió WhatsApp con tu mensaje listo para enviar.
+        </div>
+      </form>
+    </div>
+ 
+    <div class="seccion-libro" id="pooh-libro">
+      <p class="libro-titulo">Deja tu mensaje para Kalessy</p>
+      <p class="libro-sub">Un deseo, un consejo o simplemente un abrazo para la familia.</p>
+ 
+      <form id="formulario-comentario">
+        <div class="campo">
+          <textarea id="texto-comentario" name="comentario" required placeholder="Escribe tu mensaje aquí..."></textarea>
+        </div>
+        <button type="submit" class="boton boton-ancho">Publicar comentario</button>
+      </form>
+ 
+      <ul class="lista-comentarios" id="lista-comentarios">
+        <li class="libro-vacio" id="libro-vacio">Sé el primero en dejar un mensaje.</li>
+      </ul>
+    </div>
+  </section>
+ 
+  <footer class="pie">
+    <p class="pie-nombre">Kalessy Zeynep Alegría Albornoz</p>
+    <p class="pie-nota">CON AMOR, TE ESPERAMOS &middot; 29 · 08 · 2026</p>
+  </footer>
+ 
+  <script>
+    // ⚠️ Reemplaza este número por el WhatsApp real que recibirá las confirmaciones
+    // Formato: código de país + número, sin espacios ni signos (ej: 51987654321)
+    const NUMERO_WHATSAPP = "51936200570";
+ 
+    let nombreInvitadoActual = "";
+ 
+    document.getElementById('formulario-rsvp').addEventListener('submit', function (evento) {
+      evento.preventDefault();
+ 
+      const nombre = document.getElementById('nombre').value.trim();
+      const apellidos = document.getElementById('apellidos').value.trim();
+      const asistencia = document.querySelector('input[name="asistencia"]:checked');
+ 
+      if (!nombre || !apellidos || !asistencia) {
+        return;
+      }
+ 
+      const mensaje =
+        `Hola! Soy ${nombre} ${apellidos}.\n` +
+        `Confirmo mi asistencia al babyshower de Kalessy Zeynep: ${asistencia.value}.`;
+ 
+      const enlaceWhatsapp = `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
+ 
+      document.getElementById('mensaje-gracias').classList.add('visible');
+      window.open(enlaceWhatsapp, '_blank');
+ 
+      nombreInvitadoActual = `${nombre} ${apellidos}`;
+      document.getElementById('pooh-libro').classList.add('visible');
+      document.getElementById('pooh-libro').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+ 
+    const CLAVE_COMENTARIOS = 'comentarios-kalessy';
+ 
+    function obtenerComentarios() {
+      try {
+        return JSON.parse(localStorage.getItem(CLAVE_COMENTARIOS)) || [];
+      } catch (e) {
+        return [];
+      }
+    }
+ 
+    function guardarComentarios(lista) {
+      localStorage.setItem(CLAVE_COMENTARIOS, JSON.stringify(lista));
+    }
+ 
+    function formatearFecha(fechaISO) {
+      const fecha = new Date(fechaISO);
+      return fecha.toLocaleDateString('es-PE', { day: 'numeric', month: 'short' }) +
+        ' · ' + fecha.toLocaleTimeString('es-PE', { hour: '2-digit', minute: '2-digit' });
+    }
+ 
+    function pintarComentarios() {
+      const lista = obtenerComentarios();
+      const contenedor = document.getElementById('lista-comentarios');
+      const vacio = document.getElementById('libro-vacio');
+ 
+      contenedor.querySelectorAll('.comentario-item').forEach(el => el.remove());
+ 
+      if (lista.length === 0) {
+        vacio.style.display = 'block';
+        return;
+      }
+      vacio.style.display = 'none';
+ 
+      lista.slice().reverse().forEach(item => {
+        const li = document.createElement('li');
+        li.className = 'comentario-item';
+        li.innerHTML = `
+          <div class="comentario-cabecera">
+            <span class="comentario-nombre">${item.nombre}</span>
+            <span class="comentario-fecha">${formatearFecha(item.fecha)}</span>
+          </div>
+          <p class="comentario-texto"></p>
+        `;
+        li.querySelector('.comentario-texto').textContent = item.texto;
+        contenedor.appendChild(li);
+      });
+    }
+ 
+    document.getElementById('formulario-comentario').addEventListener('submit', function (evento) {
+      evento.preventDefault();
+ 
+      const campoTexto = document.getElementById('texto-comentario');
+      const texto = campoTexto.value.trim();
+      if (!texto) return;
+ 
+      const lista = obtenerComentarios();
+      lista.push({
+        nombre: nombreInvitadoActual || 'Invitado',
+        texto: texto,
+        fecha: new Date().toISOString()
+      });
+      guardarComentarios(lista);
+ 
+      campoTexto.value = '';
+      pintarComentarios();
+    });
+ 
+    window.addEventListener('storage', function (evento) {
+      if (evento.key === CLAVE_COMENTARIOS) {
+        pintarComentarios();
+      }
+    });
+ 
+    pintarComentarios();
+  </script>
+ 
+</body>
+</html>
